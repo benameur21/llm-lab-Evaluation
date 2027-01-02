@@ -15,7 +15,7 @@ Si l'empreinte SHA-256 ne correspond pas, le script supprime le fichier téléch
 L'étiquette `v1` identifie précisément la version du modèle. Elle permet de conserver plusieurs versions simultanément dans Ollama, par exemple `eps-assistant:v1` et `eps-assistant:v2`, sans les écraser. Cela facilite le versionnage, la traçabilité et le retour arrière en sélectionnant la version souhaitée dans la configuration de l'application.
 
 
-# **Partie 9 : Questions de synthèse**
+## **Partie 9 : Questions de synthèse**
 
 ### 1. Pourquoi le fichier du modèle n'est-il pas dans le dépôt Git ? Qu'est-ce qui y est à la place ?
 
